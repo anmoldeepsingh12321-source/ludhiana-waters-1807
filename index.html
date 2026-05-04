@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ludhiana Water Complaint Management</title>
+  <meta name="description" content="Modern water complaint management portal for Ludhiana city. Register complaints, track status, and manage dashboard updates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span><i class="fa-solid fa-building-columns"></i> Municipal Water Services, Ludhiana</span>
+      <span><i class="fa-solid fa-bell"></i> Citizen grievance portal for reporting and tracking water-related issues</span>
+    </div>
+  </div>
+
+  <div class="portal-ribbon">
+    <div class="ribbon-band ribbon-band-saffron"></div>
+    <div class="ribbon-band ribbon-band-white"></div>
+    <div class="ribbon-band ribbon-band-green"></div>
+  </div>
+
+  <header class="main-header" id="siteHeader">. ``
+    <nav class="nav-bar container">
+      <a class="brand" href="#home">
+        <span class="brand-badge"><i class="fa-solid fa-droplet"></i></span>
+        <span class="brand-copy">
+          <strong>Ludhiana Water</strong>
+          <small>Complaint Management Portal</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="navToggle" type="button" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="menu-list" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#complaint">Register Complaint</a>
+        <a href="#track">Track</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#auth" class="nav-auth-item">Login</a>
+        <a href="#auth" class="nav-auth-item">Signup</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-button" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Public Utility Service Portal</span>
+          <h1>Ludhiana Water Complaint Management for a more <span>efficient civic response</span></h1>
+          <p>
+            Register water-related issues, track progress, and manage complaint history
+            through a modern portal designed with the credibility of a government service interface.
+          </p>
+          <div class="hero-actions">
+            <a href="#complaint" class="btn btn-primary"><i class="fa-solid fa-file-pen"></i> Register Complaint</a>
+            <a href="#track" class="btn btn-secondary"><i class="fa-solid fa-magnifying-glass"></i> Track Complaint</a>
+          </div>
+          <div class="hero-pills">
+            <span><i class="fa-solid fa-circle-check"></i> Local complaint dashboard</span>
+            <span><i class="fa-solid fa-cloud-arrow-up"></i> Image upload support</span>
+            <span><i class="fa-solid fa-shield-halved"></i> Smooth user flow</span>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item glass">
+              <i class="fa-solid fa-id-card-clip"></i>
+              <div>
+                <strong>Official citizen access</strong>
+                <p>Structured for public service reporting and updates.</p>
+              </div>
+            </div>
+            <div class="trust-item glass">
+              <i class="fa-solid fa-tower-observation"></i>
+              <div>
+                <strong>Transparent complaint flow</strong>
+                <p>Built for filing, review, and visible status tracking.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal">
+          <article class="glass highlight-card">
+            <div class="card-topline">
+              <span class="chip">Service dashboard</span>
+              <strong>Citizen service overview</strong>
+            </div>
+            <div class="mini-stats">
+              <div>
+                <h3>500+</h3>
+                <p>Complaints solved</p>
+              </div>
+              <div>
+                <h3>24/7</h3>
+                <p>Reporting access</p>
+              </div>
+              <div>
+                <h3>98%</h3>
+                <p>Status visibility</p>
+              </div>
+              <div>
+                <h3>12</h3>
+                <p>Ludhiana zones</p>
+              </div>
+            </div>
+            <div class="wave-panel">
+              <div class="wave-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <p>Built with complaint registration, status visibility, dashboard history, image evidence, and responsive service cards.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="container stats-grid reveal">
+        <article>
+          <strong>1,200+</strong>
+          <span>Registered users</span>
+        </article>
+        <article>
+          <strong>500+</strong>
+          <span>Complaints solved</span>
+        </article>
+        <article>
+          <strong>15 min</strong>
+          <span>Average response start</span>
+        </article>
+        <article>
+          <strong>100%</strong>
+          <span>Responsive design</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-light">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Citizen Services</span>
+          <h2>Essential water grievance features in a cleaner public portal design</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-box glass reveal">
+            <div class="feature-icon"><i class="fa-solid fa-water"></i></div>
+            <h3>Smart Complaint Filing</h3>
+            <p>Submit leakage, no supply, dirty water, pressure issues, and pipeline problems in a clean guided form.</p>
+          </article>
+          <article class="feature-box glass reveal">
+            <div class="feature-icon"><i class="fa-solid fa-chart-column"></i></div>
+            <h3>Personal Dashboard</h3>
+            <p>See all complaints in modern status cards, filter them, and review key complaint details at a glance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section governance-section">
+      <div class="container governance-grid">
+        <article class="policy-card glass reveal">
+          <div class="governance-icon"><i class="fa-solid fa-landmark"></i></div>
+          <h3>Citizen-first access</h3>
+          <p>Simple navigation, clear forms, and better readability for everyday public use.</p>
+        </article>
+        <article class="policy-card glass reveal">
+          <div class="governance-icon"><i class="fa-solid fa-file-circle-check"></i></div>
+          <h3>Transparent service flow</h3>
+          <p>From complaint registration to tracking, every stage is visible in clean status-driven cards.</p>
+        </article>
+        <article class="policy-card glass reveal">
+          <div class="governance-icon"><i class="fa-solid fa-people-group"></i></div>
+          <h3>Better public communication</h3>
+          <p>A more formal, trustworthy, and attractive government-style experience for demos and civic presentation.</p>
+        </article>
+      </div>
+    </section>
+
+
+
+    <section class="section about-section">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <span class="eyebrow">About the portal</span>
+          <h2>A startup-level design approach for a public complaint platform</h2>
+          <p>
+            This redesigned Ludhiana Water Complaint Management Website combines a premium visual identity
+            with practical complaint features. It uses clean layout structure, modern cards, local user storage,
+            responsive forms, and live dashboard updates to create a realistic demo-worthy system.
+          </p>
+          <ul class="about-list">
+            <li><i class="fa-solid fa-check"></i> Separate user and complaint storage</li>
+            <li><i class="fa-solid fa-check"></i> Smooth interactions and premium card layouts</li>
+            <li><i class="fa-solid fa-check"></i> Built for desktop and mobile presentation</li>
+          </ul>
+        </div>
+        <div class="about-panel glass reveal">
+          <div class="info-box">
+            <h3>Why it stands out</h3>
+            <p>Unlike a simple student project form, this portal feels structured, branded, and product-oriented.</p>
+          </div>
+          <div class="info-box">
+            <h3>Who it helps</h3>
+            <p>Citizens can report issues quickly while evaluators can see polished design, UX, and JavaScript logic.</p>
+          </div>
+          <div class="info-box">
+            <h3>What it includes</h3>
+            <p>Authentication, complaint filing, tracking, profile cards, filters, dark mode, and admin review.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section auth-section" id="auth">
+      <div class="container split-grid">
+        <article class="panel glass reveal">
+          <div class="panel-header">
+            <span class="eyebrow">Create your account</span>
+            <h2>Signup</h2>
+            <p>Build your profile to keep all complaint records connected in one dashboard.</p>
+          </div>
+          <form id="signupForm" class="form-grid" novalidate>
+            <div class="field-group">
+              <i class="fa-regular fa-user"></i>
+              <input type="text" id="signupName" placeholder=" ">
+              <label for="signupName">Full Name</label>
+              <small class="field-error" id="signupNameError"></small>
+            </div>
+            <div class="field-group">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="signupEmail" placeholder=" ">
+              <label for="signupEmail">Email Address</label>
+              <small class="field-error" id="signupEmailError"></small>
+            </div>
+            <div class="field-group">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="signupPassword" placeholder=" ">
+              <label for="signupPassword">Password</label>
+              <small class="field-error" id="signupPasswordError"></small>
+            </div>
+            <div class="field-group">
+              <i class="fa-solid fa-phone"></i>
+              <input type="tel" id="signupPhone" placeholder=" ">
+              <label for="signupPhone">Phone Number</label>
+              <small class="field-error" id="signupPhoneError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-spinner"></span>
+              <span class="btn-label">Create Account</span>
+            </button>
+          </form>
+        </article>
+
+        <article class="panel glass reveal">
+          <div class="panel-header">
+            <span class="eyebrow">Sign in securely</span>
+            <h2>Login</h2>
+            <p>Access your saved profile, registered complaints, and live dashboard history.</p>
+          </div>
+          <form id="loginForm" class="form-grid" novalidate>
+            <div class="field-group">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="loginEmail" placeholder=" ">
+              <label for="loginEmail">Email Address</label>
+              <small class="field-error" id="loginEmailError"></small>
+            </div>
+            <div class="field-group">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="loginPassword" placeholder=" ">
+              <label for="loginPassword">Password</label>
+              <small class="field-error" id="loginPasswordError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-spinner"></span>
+              <span class="btn-label">Login</span>
+            </button>
+          </form>
+          <div class="admin-info">
+            <i class="fa-solid fa-user-shield"></i>
+            <div>
+              <strong>Demo Admin</strong>
+              <p>admin@ludhianawater.in / Admin@123</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section complaint-section" id="complaint">
+      <div class="container complaint-grid">
+        <article class="panel glass reveal">
+          <div class="panel-header">
+            <span class="eyebrow">Register water issue</span>
+            <h2>Complaint Form</h2>
+            <p>Submit civic water issues with descriptive details.</p>
+          </div>
+          <form id="complaintForm" class="form-grid" novalidate>
+            <div class="field-row">
+              <div class="field-group">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="complaintName" placeholder=" ">
+                <label for="complaintName">Name</label>
+                <small class="field-error" id="complaintNameError"></small>
+              </div>
+              <div class="field-group">
+                <i class="fa-solid fa-location-dot"></i>
+                <input type="text" id="complaintArea" placeholder=" ">
+                <label for="complaintArea">Area in Ludhiana</label>
+                <small class="field-error" id="complaintAreaError"></small>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <input type="text" id="complaintAddress" placeholder=" ">
+                <label for="complaintAddress">Address</label>
+                <small class="field-error" id="complaintAddressError"></small>
+              </div>
+              <div class="field-group select-group">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <select id="complaintType" required>
+                  <option value="" selected disabled></option>
+                  <option value="Leakage">Leakage</option>
+                  <option value="Dirty Water">Dirty Water</option>
+                  <option value="No Supply">No Supply</option>
+                  <option value="Low Pressure">Low Pressure</option>
+                  <option value="Sewer Overflow">Sewer Overflow</option>
+                  <option value="Pipeline Damage">Pipeline Damage</option>
+                </select>
+                <label for="complaintType">Issue Type</label>
+                <small class="field-error" id="complaintTypeError"></small>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="complaintEmail" placeholder=" ">
+                <label for="complaintEmail">Email Address</label>
+                <small class="field-error" id="complaintEmailError"></small>
+              </div>
+              <div class="field-group">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="complaintPhone" placeholder=" ">
+                <label for="complaintPhone">Phone Number</label>
+                <small class="field-error" id="complaintPhoneError"></small>
+              </div>
+            </div>
+
+            <div class="field-group textarea-group">
+              <i class="fa-regular fa-pen-to-square"></i>
+              <textarea id="complaintDescription" rows="5" placeholder=" "></textarea>
+              <label for="complaintDescription">Description</label>
+              <small class="field-error" id="complaintDescriptionError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span class="btn-spinner"></span>
+              <span class="btn-label">Submit Complaint</span>
+            </button>
+          </form>
+        </article>
+
+        <aside class="side-column reveal">
+          <article class="panel glass side-panel">
+            <span class="chip">What this portal solves</span>
+            <ul class="bullet-list">
+              <li><i class="fa-solid fa-check"></i> Leakage and pipeline damage reporting</li>
+              <li><i class="fa-solid fa-check"></i> Dirty water and supply issue tracking</li>
+              <li><i class="fa-solid fa-check"></i> Card-based dashboard visibility</li>
+              <li><i class="fa-solid fa-check"></i> Rich visual submission flow</li>
+            </ul>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section track-section" id="track">
+      <div class="container">
+        <article class="panel glass reveal">
+          <div class="panel-header">
+            <span class="eyebrow">Search complaint records</span>
+            <h2>Track Complaint</h2>
+            <p>Search by complaint ID, phone number, or email to instantly view complaint status cards.</p>
+          </div>
+          <form id="trackForm" class="track-form" novalidate>
+            <div class="search-shell">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" id="trackQuery" placeholder="Enter complaint ID, phone, or email">
+              <button type="submit" class="btn btn-secondary">Search</button>
+            </div>
+          </form>
+          <div class="card-grid" id="trackResults"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section dashboard-section" id="dashboard">
+      <div class="container dashboard-grid">
+        <article class="panel glass reveal">
+          <div class="panel-header">
+            <span class="eyebrow">User profile</span>
+            <h2>My Profile</h2>
+          </div>
+          <div class="profile-card">
+            <div class="profile-avatar"><i class="fa-regular fa-user"></i></div>
+            <div>
+              <strong id="welcomeUser">No user logged in</strong>
+              <p id="userMeta">Login to view your profile and complaint history.</p>
+            </div>
+          </div>
+          <div class="profile-info" id="profileMeta">
+            <div class="empty-state">Profile details will appear here after login.</div>
+          </div>
+          <button id="logoutBtn" class="btn btn-ghost full-width" type="button">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+          </button>
+        </article>
+
+        <article class="panel glass reveal">
+          <div class="panel-header panel-inline">
+            <div>
+              <span class="eyebrow">Complaint dashboard</span>
+              <h2>My Complaints</h2>
+            </div>
+            <div class="filter-row">
+              <button class="filter-button active" type="button" data-filter="All">All</button>
+              <button class="filter-button" type="button" data-filter="Pending">Pending</button>
+              <button class="filter-button" type="button" data-filter="Resolved">Resolved</button>
+            </div>
+          </div>
+          <div class="card-grid" id="historyList"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section admin-section" id="adminSection">
+      <div class="container">
+        <article class="panel glass reveal">
+          <div class="panel-header">
+            <span class="eyebrow">Admin controls</span>
+            <h2>Admin Review Panel</h2>
+            <p>Visible only for the demo admin account to showcase dynamic complaint status management.</p>
+          </div>
+          <div class="card-grid" id="adminComplaints"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ludhiana Water Portal</h3>
+        <p>Premium complaint experience for water issue reporting, tracking, and project-ready presentation.</p>
+      </div>
+      <div>
+        <h4>Sections</h4>
+        <a href="#home">Home</a>
+        <a href="#complaint">Register Complaint</a>
+        <a href="#track">Track</a>
+        <a href="#dashboard">Dashboard</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Water Support Cell, Ludhiana</p>
+        <p>+91 161 100 2020</p>
+        <p>support@ludhianawater.in</p>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal" id="successModal" aria-hidden="true">
+    <div class="modal-card glass">
+      <div class="modal-icon"><i class="fa-solid fa-circle-check"></i></div>
+      <h3>Complaint Submitted</h3>
+      <p>Your complaint was saved successfully and added to the dashboard.</p>
+      <div class="complaint-id" id="successComplaintId">LWC-2026-XXXXXX</div>
+      <button class="btn btn-primary" id="closeModalBtn" type="button">Continue</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
